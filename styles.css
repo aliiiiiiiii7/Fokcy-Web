@@ -1,0 +1,205 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap');
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    scroll-behavior: smooth;
+    font-family: 'Poppins', serif;
+}
+
+body {
+    background-color: #222831;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: -2rem auto;
+    max-width: 1200px;
+}
+
+.navigation ul {
+    display: flex;
+    list-style-type: none;
+    gap: 2rem;
+    
+}
+.navigation a { 
+    text-decoration: none;
+    color: #EEEEEE;
+}
+.navigation a:hover { 
+    color: #00ADB5;
+}
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+hr {
+    opacity: 10% ;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+}
+.ins-btn {
+    
+    width: 35px;
+    padding: 0rem 0rem;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 0 auto;
+    transform: translateY(0.75rem) translateX(1rem);
+    
+    
+}
+.arrow {
+    position: absolute;
+    transform : translateY(2rem) translateX(1rem);
+    width: 90px;
+}
+
+.hero-sub {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 7rem;
+}
+.name {
+    font-size: 2rem;
+    color: #EEEEEE;
+}
+.title {
+    font-size: 3rem;
+    color: #00ADB5;
+}
+.hero-img {
+    width: 400px;
+    height: auto;
+    margin: 0 auto;
+    padding: 1rem 0;
+}
+.hero-btn {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem ;
+}
+
+.Abt {
+    background-color: #464e4f6d ;
+    color: #EEEEEE;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    back-drop-filter: blur(4px);
+}
+
+
+.Abt:hover { 
+    background-color: #00ADB5;
+}
+
+.Acnt {
+    background-color: #464e4f6d ;
+    color: #EEEEEE;
+    border-radius: 24px;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    back-drop-filter: blur(4px);
+}
+
+.Acnt:hover { 
+    background-color: #00ADB5;
+}
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5rem auto;
+    max-width: 1200px;
+    gap: 10rem;
+}
+
+.text-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.abt-title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+.about-txt {
+    color: #EEEEEE;
+}
+
+.me {
+    color :#00ADB5
+}
+
+.abt-p {
+    text-align: justify;
+    color : rgba(238, 238, 238, 0.75);
+}
+
+.account {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+    gap: 2rem;
+}
+
+.social {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+
+.social a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    padding: 1rem;
+}
+
+.social img {
+    width: 35px;
+    height: 34px;
+}
+.acnt-title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+
+.footer-txt {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem auto;
+    max-width: 1200px;
+    gap: 10rem;
+    color: #EEEEEE;
+}
